@@ -3,6 +3,7 @@
 L'osservatorio trilingue dei minipubblici e della democrazia deliberativa in Svizzera.
 Fiches datées et sourcées, générées par pipeline automatisée avec cadrage éditorial humain (En Commun).
 
+- [Errori di raccolta]() : mini-publics/démocratie délibérative (2026-11-30)
 - [1. Judith Bernard : « Le tirage au sort rappelle à chacun qu’il est citoyen » - Revue Ball]() : mini-publics/démocratie délibérative (2026-11-27)
 - [2. Convention citoyenne sur les finances publiques : le tirage au sort des citoyens débute]() : mini-publics/démocratie délibérative (2026-11-27)
 - [3. Le CESE lance le tirage au sort des 150 citoyennes et citoyens de la Convention citoyen]() : mini-publics/démocratie délibérative (2026-11-27)
@@ -22,4 +23,3 @@ Fiches datées et sourcées, générées par pipeline automatisée avec cadrage 
 - [4. Lancement du tirage au sort pour la Convention citoyenne sur les temps de l&#x27;enfant]() : mini-publics/démocratie délibérative (2026-11-18)
 - [5. Abgelehntes Schulprojekt in Benken steigt an Bürgerversammlung wie Phönix aus der Asche]() : mini-publics/démocratie délibérative (2026-11-18)
 - [6. Schmerikon muss sparen: Bürgerversammlung erteilt Gemeinderat eine Abfuhr - Südostschwe]() : mini-publics/démocratie délibérative (2026-11-18)
-- [7. Warum Grossprojekte in Rapperswil-Jona nicht mehr vor die Bürgerversammlung kommen - Sü]() : mini-publics/démocratie délibérative (2026-11-18)
