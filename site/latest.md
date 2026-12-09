@@ -1,6 +1,6 @@
-# Digest veille MiniPublic — 2026-12-04
+# Digest veille MiniPublic — 2026-12-09
 
-_Pipeline automatisée — 172 items collectés, 15 retenus (seuil ≥ 3). Sources : 3 flux._
+_Pipeline automatisée — 180 items collectés, 15 retenus (seuil ≥ 3). Sources : 3 flux._
 
 ## 1. Judith Bernard : « Le tirage au sort rappelle à chacun qu’il est citoyen » - Revue Ballast
 
@@ -65,33 +65,33 @@ Rhône. Vénissieux : le nouveau conseil citoyen désigné par tirage au sort �
 
 Bürgerversammlung hat keine Feierlaune: Stadtfest in Rapperswil-Jona ist gestrichen  Südostschweiz
 
-## 10. Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach - Südostschweiz
+## 10. Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt - Südostschweiz
+
+- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
+- **Lien** : https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFRzUVlVbktkMjZWN244WjJUQjV5eEJlXzgtWFNLYXU0Rk9IZzNEN1RMTTZqY0xYSkhnekMtWE5LQjZnU2JYZjY1NlY0SWJXSjBzXzNyZWc2blpDb1Z5eEVCSlpNZmJmcWpnUnNsWGNUZWMyalZhMzEtUGplaTZvOHVZNUtnektQNC1ZQjFIYTJ4R3c0ck96eW55a2RCSDA2WXdNdm5QRS1nZGM?oc=5
+
+Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt  Südostschweiz
+
+## 11. Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMizAFBVV95cUxObTQxdHVUNUt4bmtseG9RQXNNTy0wQWtxbXY2VkxCSWV2R3A4TXNhRHZSV1BJbkFKdDh3MnloTzJ1dlRiZ3N5YllpUWctZmszblhyb1NYT1Y4c2lrUkhheVpZVTZlbE1mRUxtTWJicjBlV1kySVBfMldMUkJjRnpwQzNDeEc3RnJNRmJCQ1o1bkdSMkdnNTd0eDdhRTlaYXlPenZJQVJFaGhGTG1DczBCLXR1Ny1fU2tSOFc4R0dJNVQ1SjhDeWdhQTRVU3M?oc=5
 
 Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach  Südostschweiz
 
-## 11. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
-
-- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSElWbzV2RDQ2QlZZQ09ZR211TjF6bmZGSXdLQVEzUUZZQ055U0dfQWs5VFlVcVgzNjFDcGdLLTBEYWU1a3ZoUm9iUGFWU1BrMGQ2ZWp1NmR5X0V3Ynl6NG15LXRnd19MQmswOGJIeENDaEtYTjQwTE1RSXUtNjhkQ0dzcjduUkFKZzdKVFV4Vy16QnIxX2dwY3h3VGRhMXRsN2dFOWJwdUxnQQ?oc=5
-
-Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus  Südostschweiz
-
-## 12. Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen - Südostschweiz
-
-- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndpMzJWS0pZV2ZERHBWX3U2cHlvc3Nva0VtdU9hS3FSRGI2elRJNUptbDNOemcweFJ2SzdFemxHam91LUdlb1lnNzF5dDZOaU5ZcURpSVVPdGtlbk85eUdlSFpzT0pDaDZncFNZZUhQYVdFR0JOUno1Y0JUSk9icEpXT3doa0xxcmtiUWFlZXl6bnVOUVdxcTNsS1hJbmVud0hqalVxeXZYVWZWdHBBbGt3YUlyR0pWanc?oc=5
-
-Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen  Südostschweiz
-
-## 13. Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig - Südostschweiz
+## 12. Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMndRcXd4b3VxVVhNVzdTblF0cE1WQy05T1FXTmtEVnJGUzdCVTFwRFp2TWdkcnlrd3hSdFNrU2NrVTJhSkhHMHFWbURHRHJ1STk5eko1U0JIMWQ0VmRRTS1ZTmlNWTBBXzVGZXpta1lCQlJNVFk2UzdodGNVZjFyWXlIcWFacEJpQTBJNkRYcVdFZ2ZoMmRlMTU5VHFIMkJKMXNZQzQ5N2VGSHBwcUVGaXRFaVlrVUth?oc=5
 
 Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig  Südostschweiz
+
+## 13. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
+
+- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
+- **Lien** : https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSElWbzV2RDQ2QlZZQ09ZR211TjF6bmZGSXdLQVEzUUZZQ055U0dfQWs5VFlVcVgzNjFDcGdLLTBEYWU1a3ZoUm9iUGFWU1BrMGQ2ZWp1NmR5X0V3Ynl6NG15LXRnd19MQmswOGJIeENDaEtYTjQwTE1RSXUtNjhkQ0dzcjduUkFKZzdKVFV4Vy16QnIxX2dwY3h3VGRhMXRsN2dFOWJwdUxnQQ?oc=5
+
+Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus  Südostschweiz
 
 ## 14. Ein Jahr nach der Abstimmung: «Der Neubau der Schule gilt einzig der Zukunft von Benken» - Südostschweiz
 
