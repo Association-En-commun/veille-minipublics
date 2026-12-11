@@ -1,6 +1,6 @@
-# Digest veille MiniPublic — 2026-12-09
+# Digest veille MiniPublic — 2026-12-11
 
-_Pipeline automatisée — 180 items collectés, 15 retenus (seuil ≥ 3). Sources : 3 flux._
+_Pipeline automatisée — 190 items collectés, 15 retenus (seuil ≥ 3). Sources : 3 flux._
 
 ## 1. Judith Bernard : « Le tirage au sort rappelle à chacun qu’il est citoyen » - Revue Ballast
 
@@ -72,37 +72,37 @@ Bürgerversammlung hat keine Feierlaune: Stadtfest in Rapperswil-Jona ist gestri
 
 Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt  Südostschweiz
 
-## 11. Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach - Südostschweiz
-
-- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMizAFBVV95cUxObTQxdHVUNUt4bmtseG9RQXNNTy0wQWtxbXY2VkxCSWV2R3A4TXNhRHZSV1BJbkFKdDh3MnloTzJ1dlRiZ3N5YllpUWctZmszblhyb1NYT1Y4c2lrUkhheVpZVTZlbE1mRUxtTWJicjBlV1kySVBfMldMUkJjRnpwQzNDeEc3RnJNRmJCQ1o1bkdSMkdnNTd0eDdhRTlaYXlPenZJQVJFaGhGTG1DczBCLXR1Ny1fU2tSOFc4R0dJNVQ1SjhDeWdhQTRVU3M?oc=5
-
-Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach  Südostschweiz
-
-## 12. Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig - Südostschweiz
+## 11. Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMndRcXd4b3VxVVhNVzdTblF0cE1WQy05T1FXTmtEVnJGUzdCVTFwRFp2TWdkcnlrd3hSdFNrU2NrVTJhSkhHMHFWbURHRHJ1STk5eko1U0JIMWQ0VmRRTS1ZTmlNWTBBXzVGZXpta1lCQlJNVFk2UzdodGNVZjFyWXlIcWFacEJpQTBJNkRYcVdFZ2ZoMmRlMTU5VHFIMkJKMXNZQzQ5N2VGSHBwcUVGaXRFaVlrVUth?oc=5
 
 Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig  Südostschweiz
 
-## 13. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
+## 12. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSElWbzV2RDQ2QlZZQ09ZR211TjF6bmZGSXdLQVEzUUZZQ055U0dfQWs5VFlVcVgzNjFDcGdLLTBEYWU1a3ZoUm9iUGFWU1BrMGQ2ZWp1NmR5X0V3Ynl6NG15LXRnd19MQmswOGJIeENDaEtYTjQwTE1RSXUtNjhkQ0dzcjduUkFKZzdKVFV4Vy16QnIxX2dwY3h3VGRhMXRsN2dFOWJwdUxnQQ?oc=5
 
 Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus  Südostschweiz
 
-## 14. Ein Jahr nach der Abstimmung: «Der Neubau der Schule gilt einzig der Zukunft von Benken» - Südostschweiz
+## 13. Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMifEFVX3lxTFB4algwN0Ruek9hTGUtSWlzMGVNYkV2MGctc2d6UjFPdUJnZzFjZHJlYzRnN21aQ1ZjMlFMcWxOS1lHN2Z5bGl5WXY1OHZXMVZ0M2F3OGlmQTZNRHBWamtzRkFhNV82S0dBekhvWWIyZ3N5dVQxbER4UDd1b2k?oc=5
+- **Lien** : https://news.google.com/rss/articles/CBMizAFBVV95cUxObTQxdHVUNUt4bmtseG9RQXNNTy0wQWtxbXY2VkxCSWV2R3A4TXNhRHZSV1BJbkFKdDh3MnloTzJ1dlRiZ3N5YllpUWctZmszblhyb1NYT1Y4c2lrUkhheVpZVTZlbE1mRUxtTWJicjBlV1kySVBfMldMUkJjRnpwQzNDeEc3RnJNRmJCQ1o1bkdSMkdnNTd0eDdhRTlaYXlPenZJQVJFaGhGTG1DczBCLXR1Ny1fU2tSOFc4R0dJNVQ1SjhDeWdhQTRVU3M?oc=5
 
-Ein Jahr nach der Abstimmung: «Der Neubau der Schule gilt einzig der Zukunft von Benken»  Südostschweiz
+Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach  Südostschweiz
 
-## 15. Abgelehntes Schulprojekt in Benken steigt an Bürgerversammlung wie Phönix aus der Asche - Südostschweiz
+## 14. Abgelehntes Schulprojekt in Benken steigt an Bürgerversammlung wie Phönix aus der Asche - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMizgFBVV95cUxPV01BMHZMc21TNzBjTHF1RlV5QzUzZExQQ0xFWC1GNFRlVi1OT3dVS2p1ZGdkc1c4bE8xbXZTWEwxWk4tbEhacHJMczVFU3B6eDkwaXhRbVdDV3VXamJQRWRScmRnTXZnZmdsdmVOcHpPenRaazh1c1dXbmtVMHc2VC1Ec2dKTU5LMTZna3A2RTBtX2pwRjdtdVlmSzkyN1hLOU5MMXBwLXpTaTA2LTJDWGR1MWtKcG5hd1lPNHRDaXFOSUg1bzl2RU1wOTRHdw?oc=5
 
 Abgelehntes Schulprojekt in Benken steigt an Bürgerversammlung wie Phönix aus der Asche  Südostschweiz
+
+## 15. Ein Jahr nach der Abstimmung: «Der Neubau der Schule gilt einzig der Zukunft von Benken» - Südostschweiz
+
+- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
+- **Lien** : https://news.google.com/rss/articles/CBMifEFVX3lxTFB4algwN0Ruek9hTGUtSWlzMGVNYkV2MGctc2d6UjFPdUJnZzFjZHJlYzRnN21aQ1ZjMlFMcWxOS1lHN2Z5bGl5WXY1OHZXMVZ0M2F3OGlmQTZNRHBWamtzRkFhNV82S0dBekhvWWIyZ3N5dVQxbER4UDd1b2k?oc=5
+
+Ein Jahr nach der Abstimmung: «Der Neubau der Schule gilt einzig der Zukunft von Benken»  Südostschweiz
