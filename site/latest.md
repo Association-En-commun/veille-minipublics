@@ -1,6 +1,6 @@
-# Digest veille MiniPublic — 2026-12-18
+# Digest veille MiniPublic — 2026-12-21
 
-_Pipeline automatisée — 174 items collectés, 14 retenus (seuil ≥ 3). Sources : 3 flux._
+_Pipeline automatisée — 173 items collectés, 14 retenus (seuil ≥ 3). Sources : 3 flux._
 
 ## 1. Judith Bernard : « Le tirage au sort rappelle à chacun qu’il est citoyen » - Revue Ballast
 
@@ -72,26 +72,26 @@ Bürgerversammlung hat keine Feierlaune: Stadtfest in Rapperswil-Jona ist gestri
 
 Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach  Südostschweiz
 
-## 11. Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen - Südostschweiz
-
-- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndpMzJWS0pZV2ZERHBWX3U2cHlvc3Nva0VtdU9hS3FSRGI2elRJNUptbDNOemcweFJ2SzdFemxHam91LUdlb1lnNzF5dDZOaU5ZcURpSVVPdGtlbk85eUdlSFpzT0pDaDZncFNZZUhQYVdFR0JOUno1Y0JUSk9icEpXT3doa0xxcmtiUWFlZXl6bnVOUVdxcTNsS1hJbmVud0hqalVxeXZYVWZWdHBBbGt3YUlyR0pWanc?oc=5
-
-Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen  Südostschweiz
-
-## 12. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
+## 11. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSElWbzV2RDQ2QlZZQ09ZR211TjF6bmZGSXdLQVEzUUZZQ055U0dfQWs5VFlVcVgzNjFDcGdLLTBEYWU1a3ZoUm9iUGFWU1BrMGQ2ZWp1NmR5X0V3Ynl6NG15LXRnd19MQmswOGJIeENDaEtYTjQwTE1RSXUtNjhkQ0dzcjduUkFKZzdKVFV4Vy16QnIxX2dwY3h3VGRhMXRsN2dFOWJwdUxnQQ?oc=5
 
 Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus  Südostschweiz
 
-## 13. Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt - Südostschweiz
+## 12. Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFRzUVlVbktkMjZWN244WjJUQjV5eEJlXzgtWFNLYXU0Rk9IZzNEN1RMTTZqY0xYSkhnekMtWE5LQjZnU2JYZjY1NlY0SWJXSjBzXzNyZWc2blpDb1Z5eEVCSlpNZmJmcWpnUnNsWGNUZWMyalZhMzEtUGplaTZvOHVZNUtnektQNC1ZQjFIYTJ4R3c0ck96eW55a2RCSDA2WXdNdm5QRS1nZGM?oc=5
 
 Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt  Südostschweiz
+
+## 13. Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen - Südostschweiz
+
+- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
+- **Lien** : https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndpMzJWS0pZV2ZERHBWX3U2cHlvc3Nva0VtdU9hS3FSRGI2elRJNUptbDNOemcweFJ2SzdFemxHam91LUdlb1lnNzF5dDZOaU5ZcURpSVVPdGtlbk85eUdlSFpzT0pDaDZncFNZZUhQYVdFR0JOUno1Y0JUSk9icEpXT3doa0xxcmtiUWFlZXl6bnVOUVdxcTNsS1hJbmVud0hqalVxeXZYVWZWdHBBbGt3YUlyR0pWanc?oc=5
+
+Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen  Südostschweiz
 
 ## 14. Ein Jahr nach der Abstimmung: «Der Neubau der Schule gilt einzig der Zukunft von Benken» - Südostschweiz
 
