@@ -1,6 +1,6 @@
-# Digest veille MiniPublic — 2026-12-21
+# Digest veille MiniPublic — 2026-12-23
 
-_Pipeline automatisée — 173 items collectés, 14 retenus (seuil ≥ 3). Sources : 3 flux._
+_Pipeline automatisée — 174 items collectés, 14 retenus (seuil ≥ 3). Sources : 3 flux._
 
 ## 1. Judith Bernard : « Le tirage au sort rappelle à chacun qu’il est citoyen » - Revue Ballast
 
