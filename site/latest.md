@@ -1,6 +1,6 @@
-# Digest veille MiniPublic — 2026-12-28
+# Digest veille MiniPublic — 2026-12-30
 
-_Pipeline automatisée — 161 items collectés, 15 retenus (seuil ≥ 3). Sources : 3 flux._
+_Pipeline automatisée — 174 items collectés, 15 retenus (seuil ≥ 3). Sources : 3 flux._
 
 ## 1. Judith Bernard : « Le tirage au sort rappelle à chacun qu’il est citoyen » - Revue Ballast
 
@@ -58,19 +58,19 @@ Frouzins. Tirage au sort du conseil citoyen  ladepeche.fr
 
 Rhône. Vénissieux : le nouveau conseil citoyen désigné par tirage au sort  Le Progrès
 
-## 9. Trotz Kritik: Dieses Sparpaket für die Schule zieht der Stadtrat von Rapperswil-Jona durch - Südostschweiz
-
-- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMizwFBVV95cUxOcWhMX2VDRDBYenNvc0oxRV9NYmJLU0QwazRMX2ZLLWpxSGxmYVBkdXJGeXZtSlN0SG9aekx5TGM3UElwTWo3djlXMzBzbjBJUXlraldXZW95ZDhzSk90RTBaLUEzTkNoX0gtMWxYU0lKSERmaHo3UnNUM0VBTmwzUGFIelFPbUw0QzJGREtHeWdHVFVjcnJ5cWNUOVNwSFNnaFRFZjFtZFRsdncwZVdiYS1XbUpOR2JzcVMxSURxN01OYjdpc2Y0Z0RRUTRFYzQ?oc=5
-
-Trotz Kritik: Dieses Sparpaket für die Schule zieht der Stadtrat von Rapperswil-Jona durch  Südostschweiz
-
-## 10. Bürgerversammlung hat keine Feierlaune: Stadtfest in Rapperswil-Jona ist gestrichen - Südostschweiz
+## 9. Bürgerversammlung hat keine Feierlaune: Stadtfest in Rapperswil-Jona ist gestrichen - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEVGaHEyTHE4a3RqV2ZTSHhmbUx3YTZJcm05QXFlUkJ0allERXpFZi0zcUhFS0dBNjBuQ2ZNNUdkTUtZaHF2bnkxT3N3Tmxaa2tJaGNsX0x4bjVoSTBucElROW02dVZ4cWowdm9PMnR0cWJxSmFNd01sQmJNcW1jbm9CTFVjQTZxXzdKSlVDbGJ1V0NZVG4yVS0yOUNRZ2VFeDIzd2pZSG1SNHZ3dHg5S1VuQ2JWamwtRy1ZZGw4ZzZMaHA4S2c?oc=5
 
 Bürgerversammlung hat keine Feierlaune: Stadtfest in Rapperswil-Jona ist gestrichen  Südostschweiz
+
+## 10. Trotz Kritik: Dieses Sparpaket für die Schule zieht der Stadtrat von Rapperswil-Jona durch - Südostschweiz
+
+- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
+- **Lien** : https://news.google.com/rss/articles/CBMizwFBVV95cUxOcWhMX2VDRDBYenNvc0oxRV9NYmJLU0QwazRMX2ZLLWpxSGxmYVBkdXJGeXZtSlN0SG9aekx5TGM3UElwTWo3djlXMzBzbjBJUXlraldXZW95ZDhzSk90RTBaLUEzTkNoX0gtMWxYU0lKSERmaHo3UnNUM0VBTmwzUGFIelFPbUw0QzJGREtHeWdHVFVjcnJ5cWNUOVNwSFNnaFRFZjFtZFRsdncwZVdiYS1XbUpOR2JzcVMxSURxN01OYjdpc2Y0Z0RRUTRFYzQ?oc=5
+
+Trotz Kritik: Dieses Sparpaket für die Schule zieht der Stadtrat von Rapperswil-Jona durch  Südostschweiz
 
 ## 11. Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus - Südostschweiz
 
@@ -86,19 +86,19 @@ Bürgerversammlung in Gommiswald: Statt Debatten gibt es Gelächter und Applaus�
 
 Wenn WC-Häuschen und Bibliothek die Debatte dominieren, ist Bürgerversammlung in Uznach  Südostschweiz
 
-## 13. Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig - Südostschweiz
-
-- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
-- **Lien** : https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMndRcXd4b3VxVVhNVzdTblF0cE1WQy05T1FXTmtEVnJGUzdCVTFwRFp2TWdkcnlrd3hSdFNrU2NrVTJhSkhHMHFWbURHRHJ1STk5eko1U0JIMWQ0VmRRTS1ZTmlNWTBBXzVGZXpta1lCQlJNVFk2UzdodGNVZjFyWXlIcWFacEJpQTBJNkRYcVdFZ2ZoMmRlMTU5VHFIMkJKMXNZQzQ5N2VGSHBwcUVGaXRFaVlrVUth?oc=5
-
-Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig  Südostschweiz
-
-## 14. Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt - Südostschweiz
+## 13. Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt - Südostschweiz
 
 - **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
 - **Lien** : https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFRzUVlVbktkMjZWN244WjJUQjV5eEJlXzgtWFNLYXU0Rk9IZzNEN1RMTTZqY0xYSkhnekMtWE5LQjZnU2JYZjY1NlY0SWJXSjBzXzNyZWc2blpDb1Z5eEVCSlpNZmJmcWpnUnNsWGNUZWMyalZhMzEtUGplaTZvOHVZNUtnektQNC1ZQjFIYTJ4R3c0ck96eW55a2RCSDA2WXdNdm5QRS1nZGM?oc=5
 
 Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erwischt  Südostschweiz
+
+## 14. Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig - Südostschweiz
+
+- **Score** : 3 (Schweiz (CH)) · **Source** : news-de · **Langue** : de
+- **Lien** : https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMndRcXd4b3VxVVhNVzdTblF0cE1WQy05T1FXTmtEVnJGUzdCVTFwRFp2TWdkcnlrd3hSdFNrU2NrVTJhSkhHMHFWbURHRHJ1STk5eko1U0JIMWQ0VmRRTS1ZTmlNWTBBXzVGZXpta1lCQlJNVFk2UzdodGNVZjFyWXlIcWFacEJpQTBJNkRYcVdFZ2ZoMmRlMTU5VHFIMkJKMXNZQzQ5N2VGSHBwcUVGaXRFaVlrVUth?oc=5
+
+Gegen Schluss wird es an der Bürgerversammlung in Rapperswil-Jona hitzig  Südostschweiz
 
 ## 15. Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen - Südostschweiz
 
@@ -106,7 +106,3 @@ Bürger streichen das Stadtfest in Rapperswil-Jona: Festleiter Villiger kalt erw
 - **Lien** : https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndpMzJWS0pZV2ZERHBWX3U2cHlvc3Nva0VtdU9hS3FSRGI2elRJNUptbDNOemcweFJ2SzdFemxHam91LUdlb1lnNzF5dDZOaU5ZcURpSVVPdGtlbk85eUdlSFpzT0pDaDZncFNZZUhQYVdFR0JOUno1Y0JUSk9icEpXT3doa0xxcmtiUWFlZXl6bnVOUVdxcTNsS1hJbmVud0hqalVxeXZYVWZWdHBBbGt3YUlyR0pWanc?oc=5
 
 Was die Parteien von Rapperswil-Jona für die Bürgerversammlung empfehlen  Südostschweiz
-
-## Erreurs de collecte
-
-- news-it: HTTP Error 429: Too Many Requests
